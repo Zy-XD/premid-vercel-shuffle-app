@@ -1,0 +1,99 @@
+{
+  "$schema": "https://schemas.premid.app/metadata/1.15",
+  "apiVersion": 1,
+  "author": {
+    "id": "979674905434026024",
+    "name": "zy.xd"
+  },
+  "service": "Vercel Shuffle App",
+  "description": {
+    "en": "Shuffle your YouTube playlist | App by Jonathan - https://github.com/imagevars/playlistShuffle | https://shuffle-playlist.vercel.app"
+  },
+  "url": "shuffle-playlist.vercel.app",
+  "version": "1.0.0",
+  "logo": "https://shuffle-playlist.vercel.app/assets/apple-touch-icon-1024x1024.png",
+  "thumbnail": "https://i.imgur.com/000000.png",
+  "color": "#E40813",
+  "category": "music",
+  "tags": [
+    "video",
+    "streaming",
+    "music",
+    "youtube",
+    "shuffle"
+  ],
+  "settings": [
+    {
+      "id": "privacy",
+      "title": "Privacy Mode",
+      "icon": "fad fa-shield-alt",
+      "value": false
+    },
+    {
+      "id": "showAsListening",
+      "title": "Show song in status",
+      "icon": "fad fa-music",
+      "if": {
+        "privacy": false
+      },
+      "value": false
+    },
+    {
+      "id": "artistAsTitle",
+      "if": {
+        "privacy": false
+      },
+      "title": "Show Artist as Title",
+      "icon": "fad fa-user-large",
+      "value": true
+    },
+    {
+      "id": "cover",
+      "title": "Show Cover",
+      "icon": "fad fa-images",
+      "value": true,
+      "if": {
+        "privacy": false
+      }
+    },
+    {
+      "id": "timestamps",
+      "title": "Show Timestamps",
+      "icon": "fad fa-stopwatch",
+      "value": true,
+      "if": {
+        "privacy": false
+      }
+    },
+    {
+      "id": "buttons",
+      "title": "Show Buttons",
+      "icon": "fad fa-compress-arrows-alt",
+      "value": true,
+      "if": {
+        "privacy": false
+      }
+    },
+    {
+      "id": "browsing",
+      "title": "Show Browsing",
+      "icon": "fad fa-compass",
+      "value": true
+    },
+    {
+      "id": "hidePaused",
+      "title": "Hide Paused",
+      "icon": "fad fa-pause-circle",
+      "value": false,
+      "if": {
+        "privacy": false
+      }
+    },
+    {
+      "id": "useTimeLeft",
+      "title": "Use Time Left",
+      "icon": "fad fa-stopwatch",
+      "value": true
+    }
+  ]
+}
